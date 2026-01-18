@@ -1,4 +1,4 @@
-# Aashiqui Image Slider
+# Image Slider with Music
 
 An interactive animated image slider featuring poetic Urdu verses about love, emotions, and relationships. The project combines beautiful image animations with background music for an immersive experience.
 
